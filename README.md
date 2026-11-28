@@ -137,9 +137,13 @@ I am a **Data Analyst** with hands-on experience through a virtual internship at
 </div>
 
 
-## Copyright & Usage
+
+## Copyright & Usage Policy
 
 © 2026 Piyush Dave. All rights reserved.
 
-This portfolio is shared for viewing and demonstration purposes only. Copying, redistribution, modification, or reuse of its contents requires prior written permission.
+This portfolio is publicly available for viewing and demonstration purposes only.
 
+Copying, reproducing, modifying, redistributing, or presenting any part of this portfolio as your own work without prior written permission is prohibited.
+
+For usage permissions, contact: piyushdave3008@gmail.com
