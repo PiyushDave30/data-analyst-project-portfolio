@@ -135,3 +135,11 @@ I am a **Data Analyst** with hands-on experience through a virtual internship at
 **⭐ If you find this portfolio helpful, consider giving it a star!**
 
 </div>
+
+
+## Copyright & Usage
+
+© 2026 Piyush Dave. All rights reserved.
+
+This portfolio is shared for viewing and demonstration purposes only. Copying, redistribution, modification, or reuse of its contents requires prior written permission.
+
