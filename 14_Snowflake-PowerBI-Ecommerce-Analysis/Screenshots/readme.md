@@ -17,6 +17,6 @@ Proof of each step. [← Project home](../readme.md)
 ## 📊 Power BI
 | Area | Screens |
 |---|---|
-| Dashboard | [Home](Power-Bi/01_Home.png) · [Executive](Power-Bi/02_executive.png) · [Revenue](Power-Bi/03_revenue_profit.png) · [Customers](Power-Bi/04_customer.png) · [Returns](Power-Bi/05_returns.png) · [Marketing](Power-Bi/06_marketing.png) · [Insights](Power-Bi/07_insights.png) |
+| Dashboard | [Home](Power-Bi/01_home.png) · [Executive](Power-Bi/02_executive.png) · [Revenue](Power-Bi/03_revenue_profit.png) · [Customers](Power-Bi/04_customer.png) · [Returns](Power-Bi/05_returns.png) · [Marketing](Power-Bi/06_marketing.png) · [Insights](Power-Bi/07_insights.png) |
 | Model and security | [Data model](Power-Bi/data_model.png) · [RLS roles](Power-Bi/rls_roles.png) · [RLS test](Power-Bi/rls_testing.png) |
 | Service | [Published report](Power-Bi/pbi_service.png) · [Refresh](Power-Bi/schedule_refresh.png) · [Scorecard](Power-Bi/scorecard.png) |
