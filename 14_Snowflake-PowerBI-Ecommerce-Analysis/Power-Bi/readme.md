@@ -1,7 +1,7 @@
 
 # 📊 Power BI: the dashboard
 
-**Files:** `Ecommerce_Analysis.Power-Bix` · [PDF view](Ecommerce_Analysis.pdf) (no Power BI needed)
+**Files:** `Ecommerce_Analysis.Power-Bix` · [PDF view](Ecommerce%20Analysis.pdf) (no Power BI needed)
 
 ![Home](../Screenshots/Power-Bi/01_home.png)
 
