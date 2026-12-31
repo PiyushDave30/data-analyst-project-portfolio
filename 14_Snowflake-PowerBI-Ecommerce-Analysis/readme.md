@@ -33,7 +33,7 @@ So I stored the data in **Snowflake** (a cloud database for analysis) and built 
 ---
 
 ## 🗺️ The whole journey in one picture
-![Project architecture](Screenshots/architecture.png)
+![Project architecture](architecture.png)
 
 ---
 
