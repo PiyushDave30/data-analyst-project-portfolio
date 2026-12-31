@@ -36,17 +36,17 @@ WHERE C.ORDER_COUNT > 3
 GROUP BY O.CUSTOMER_SEGMENT;
 ```
 
-![Join result](../Screenshots/Snowflake/07_joins.png)
+![Join result](07_joins.png)
 
 **Result:** Consumer leads with **389** orders from these customers.
 
 ## ✅ Data checks
 1,000 rows, 0 duplicate order IDs, 0 nulls in key columns, revenue 236,764.29, profit 66,190.66.
 
-![Validation](../Screenshots/Snowflake/04_data_validation.png)
+![Validation](04_data_validation.png)
 
 ## 📈 Analysis
-![Window functions](../Screenshots/Snowflake/05_window_fun_cte.png)
+![Window functions](05_window_fun_cte.png)
 
 ## 👁️ Views
 | View | Gives |
@@ -55,4 +55,4 @@ GROUP BY O.CUSTOMER_SEGMENT;
 | `V_MONTHLY_SALES` | Orders, revenue and profit by month |
 | `V_CATEGORY_PERFORMANCE` | Revenue, profit and returns by category |
 
-![Views](../Screenshots/Snowflake/06_views.png)
+![Views](06_views.png)
