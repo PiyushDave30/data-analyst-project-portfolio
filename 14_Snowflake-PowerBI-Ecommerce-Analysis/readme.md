@@ -44,8 +44,10 @@ So I stored the data in **Snowflake** (a cloud database for analysis) and built 
 **Why:** The warehouse does the work, the database and schema keep data organised.
 
 ![Warehouse](Screenshots/Snowflake/01_warehouse.png)
+---
 
 ![Database and schema](Screenshots/Snowflake/02_database.png)
+---
 
 ### Step 2: Load the data
 **What I did:** Uploaded the CSV to a stage and copied it into a table.
@@ -53,6 +55,7 @@ So I stored the data in **Snowflake** (a cloud database for analysis) and built 
 **Why:** A stage is a waiting area for files before they enter a table.
 
 ![Table with loaded data](Screenshots/Snowflake/03_table_creation.png)
+---
 
 ### Step 3: Check the data
 **What I did:** Compared rows, duplicates, nulls and totals with the source file.
@@ -60,6 +63,7 @@ So I stored the data in **Snowflake** (a cloud database for analysis) and built 
 **Why:** A good-looking chart on wrong data is still wrong.
 
 ![Validation result](Screenshots/Snowflake/04_data_validation.png)
+---
 
 ### Step 4: Ask questions with SQL
 **What I did:** Used CTEs, window functions and joins.
@@ -67,8 +71,10 @@ So I stored the data in **Snowflake** (a cloud database for analysis) and built 
 **Why:** To see trends over time and compare groups of customers.
 
 ![Window functions and CTE](Screenshots/Snowflake/05_window_fun_cte.png)
+---
 
 ![Join result](Screenshots/Snowflake/07_joins.png)
+---
 
 ### Step 5: Create views
 **What I did:** Saved three queries as views.
@@ -76,6 +82,7 @@ So I stored the data in **Snowflake** (a cloud database for analysis) and built 
 **Why:** Reports can reuse the same logic in one place.
 
 ![Views](Screenshots/Snowflake/06_views.png)
+---
 
 ### Step 6: Connect Power BI
 **What I did:** Connected with DirectQuery and built a data model with DAX measures.
@@ -83,6 +90,7 @@ So I stored the data in **Snowflake** (a cloud database for analysis) and built 
 **Why:** Visuals query Snowflake instead of holding a copy of the orders.
 
 ![Data model](Screenshots/Power-Bi/data_model.png)
+---
 
 ### Step 7: Control who sees what
 **What I did:** Created row-level security roles by country and tested them in Power BI Desktop.
@@ -90,8 +98,9 @@ So I stored the data in **Snowflake** (a cloud database for analysis) and built 
 **Why:** A country manager should see only that country.
 
 ![Security roles](Screenshots/Power-Bi/rls_roles.png)
-
+---
 ![India Manager view](Screenshots/Power-Bi/rls_testing.png)
+---
 
 ### Step 8: Publish and monitor
 **What I did:** Published to Power BI Service, set a daily refresh and added a scorecard.
@@ -99,8 +108,10 @@ So I stored the data in **Snowflake** (a cloud database for analysis) and built 
 **Why:** So the report is online and the profit margin is tracked against a 30% sample target.
 
 ![Published report](Screenshots/Power-Bi/pbi_service.png)
+---
 
 ![Scheduled refresh](Screenshots/Power-Bi/schedule_refresh.png)
+---
 
 ![Scorecard](Screenshots/Power-Bi/scorecard.png)
 
