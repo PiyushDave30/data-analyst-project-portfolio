@@ -2,7 +2,7 @@
  
 # Hi, I'm Piyush Dave 
  
-### Data Analyst | SQL · Power BI · Tableau · Excel · Python · Snowflake
+### Data Analyst | SQL · Power BI · Tableau · Excel · Python · Snowflake 
 
 <p>
   <a href="https://www.linkedin.com/in/piyushdave30/">
